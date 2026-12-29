@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "value": "HarmonyOS 7 Skills crate demo",
+      "name": "module_desc"
+    },
+    {
+      "value": "SkillCrate 示例",
+      "name": "EntryAbility_desc"
+    },
+    {
+      "value": "SkillCrate",
+      "name": "EntryAbility_label"
+    }
+  ]
+}
